@@ -22,9 +22,7 @@
 
 7. Execute the script by pressing F5
 
-
-
-###Once SOILIE runs, perform the following steps as prompted:
+### Once SOILIE runs, perform the following steps as prompted:
 
 
 
