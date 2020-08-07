@@ -1,6 +1,6 @@
 Welcome to the SOILIE Wiki!
 
-# What is SOILIE?
+# What is SOILIE? - still messy, needs edit
 The Science of Imagination Laboratory Imagination Engine (SOILIE) is a program designed to cognitively model 2D visual images that functionally resemble human imaginings given the same input. The goal of the _Science of Imagination Labratory_ is to understand how people generate visual scenes in their heads and to understand it well enough to replicate it with computer software. The SOILIE model is composed of multiple subsystems and databases that together take an initial query and generate a rendered image of a 2D scene depicting the initial query and several semantically related objects along with it.  For example, the query "dog" would retrieve an image of a dog, but also several associated co-occurring images of objects such as "leash", "man", and "tree". 
 
 Used as a proxy for human perceptual memory, SOILIE's dataset is a collection of over fifty thousand images and more than ten thousand object labels derived from a combination of two online games created by Luis von Ahn: the "ESP Game" (1) and "Peekaboom". In the ESP Game, two randomly assigned players who have no direct communication between one another attempt to describe an image of a scene using the same words. When both partners describe the image using the same word, a point would be received and a new image shown. The game lasts a total of three minutes resulting in semantically related label correlations of objects in images often found together such as "car" and "road".
