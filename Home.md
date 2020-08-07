@@ -65,3 +65,4 @@ Please insert single word query. `
 
 ## Relevant Publications
 [testing a link](https://www.google.ca/)
+[Labeling Images with a Computer Game](https://www.cs.cmu.edu/~biglou/ESP.pdf)
