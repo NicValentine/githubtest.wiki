@@ -1,4 +1,4 @@
-#SOILIE Installation Instructions
+# SOILIE Installation Instructions
 
 1. Install python 3.6 or later
 
