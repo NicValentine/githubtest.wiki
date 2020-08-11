@@ -1,5 +1,3 @@
-Welcome to the SOILIE Wiki!
-
 # What is SOILIE? - still messy, needs edit
 The Science of Imagination Laboratory Imagination Engine (SOILIE) is a program designed to cognitively model 2D visual images that functionally resemble human imaginings given the same input. The goal of the _Science of Imagination Labratory_ is to understand how people generate visual scenes in their heads and to understand it well enough to replicate it with computer software. The SOILIE model is composed of multiple subsystems and databases that together take an initial query and generate a rendered image of a 2D scene depicting the initial query and several semantically related objects along with it.  For example, the query "dog" would retrieve an image of a dog, but also several associated co-occurring images of objects such as "leash", "man", and "tree". 
 
