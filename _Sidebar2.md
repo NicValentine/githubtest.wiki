@@ -1,0 +1,1 @@
+[Installation instructions](https://github.com/NicValentine/githubtest/wiki/Welcome-to-the-SOILIE-Wiki%21/_edit#soilie-installation-instructions)
