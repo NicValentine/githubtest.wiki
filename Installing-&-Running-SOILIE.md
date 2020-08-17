@@ -1,5 +1,5 @@
 
-### SOILIE Installation Instructions
+## SOILIE Installation Instructions
 
 1. Install python 3.6 or later
 
@@ -22,7 +22,7 @@
 
 7. Execute the script by pressing F5
 
-### Once SOILIE runs, perform the following steps as prompted:
+## Once SOILIE runs, perform the following steps as prompted:
 ```
 Use ImageNet or Peekaboom [I/P]?
 P
