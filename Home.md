@@ -9,7 +9,3 @@ In Peekaboom, a similar strategy takes place between two randomly assigned playe
 
 Work continues to be done on SOILIE by The Science of Imagination Laboratory to implement several cognitive capacities thereby creating a more robust model of human visual imagination consistent with empirical findings in cognitive science. See (x) for an example of how the ambiguity of homonyms such as "mouse", computer versus mammal, was resolved in SOILIE. 
 
-
-## Relevant Publications
-[testing a link](https://www.google.ca/)
-[Labeling Images with a Computer Game](https://www.cs.cmu.edu/~biglou/ESP.pdf)
