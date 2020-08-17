@@ -1,4 +1,5 @@
 **SOILIE WIKI**
 
 * [Home]()
-*Installation 
+*Installation & Running SOILIE
+
