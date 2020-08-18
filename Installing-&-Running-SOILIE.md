@@ -3,7 +3,7 @@
 
 1. Install python 3.6 or later
 
-2. Pip Install the following packages:
+2. Pip Install the following packages using the command line:
 * NumPy
 * PyGame
 * Pillow
@@ -12,8 +12,7 @@
 * requests
 
 ```python
-s = "Python syntax highlighting"
-print s
+pip install Numpy
 ```
 
 3. Ensure that the _soile-master_ > _FileData_ folder contains the _peekaboom_ folder
