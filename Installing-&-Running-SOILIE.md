@@ -12,7 +12,7 @@
 * requests
 
 ```python
-pip install Numpy
+pip install numpy
 ```
 
 3. Ensure that the _soile-master_ > _FileData_ folder contains the _peekaboom_ folder
