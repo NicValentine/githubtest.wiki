@@ -11,6 +11,11 @@
 * urlib
 * requests
 
+```python
+s = "Python syntax highlighting"
+print s
+```
+
 3. Ensure that the _soile-master_ > _FileData_ folder contains the _peekaboom_ folder
 
 4. Open the _peekabook_ folder and verify it contains the folders _images_ and _results_
