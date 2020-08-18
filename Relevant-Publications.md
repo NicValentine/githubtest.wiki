@@ -6,7 +6,7 @@ Breault, V., Ouellet, S., Somers, S. & Davies, J. (2013). SOILIE: A computationa
 of 2D imagination. In R. West & T. Stewart (eds.), *Proceedings of the 12th International
 Conference on Cognitive Modeling* , Ottawa: Carleton University. 95—100. 
 
-## COHERENCER and Solving the problem of incoherence in SOILIE
+## COHERENCER: Solving the problem of incoherence in SOILIE
 
 
 
